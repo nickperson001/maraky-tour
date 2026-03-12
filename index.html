@@ -1,0 +1,1172 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maraky Tour & Travel Cirebon | Premium Travel Experiences</title>
+    <meta name="description" content="Maraky Tour & Travel Cirebon - Professional travel agency with 5.0 rating. Paket wisata domestik, city tour, and unforgettable travel experiences.">
+    <meta name="keywords" content="biro perjalanan wisata cirebon, tour and travel, paket wisata, city tour cirebon, tour organizer">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Plus Jakarta Sans', 'sans-serif'],
+                        display: ['Playfair Display', 'serif'],
+                    },
+                    colors: {
+                        brand: {
+                            dark: '#0a0a0f',
+                            navy: '#0f172a',
+                            blue: '#1e3a8a',
+                            primary: '#3b82f6',
+                            accent: '#f59e0b',
+                            gold: '#eab308',
+                            rose: '#f43f5e',
+                            teal: '#14b8a6',
+                            purple: '#8b5cf6',
+                        }
+                    },
+                    animation: {
+                        'fade-up': 'fadeUp 1s ease-out forwards',
+                        'slide-in': 'slideIn 0.8s ease-out forwards',
+                        'float': 'float 6s ease-in-out infinite',
+                        'pulse-glow': 'pulseGlow 2s ease-in-out infinite',
+                        'spin-slow': 'spin 20s linear infinite',
+                    },
+                    keyframes: {
+                        fadeUp: {
+                            '0%': { opacity: '0', transform: 'translateY(60px)' },
+                            '100%': { opacity: '1', transform: 'translateY(0)' },
+                        },
+                        slideIn: {
+                            '0%': { opacity: '0', transform: 'translateX(-40px)' },
+                            '100%': { opacity: '1', transform: 'translateX(0)' },
+                        },
+                        float: {
+                            '0%, 100%': { transform: 'translateY(0) rotate(0deg)' },
+                            '50%': { transform: 'translateY(-30px) rotate(5deg)' },
+                        },
+                        pulseGlow: {
+                            '0%, 100%': { boxShadow: '0 0 20px rgba(245, 158, 11, 0.4)' },
+                            '50%': { boxShadow: '0 0 40px rgba(245, 158, 11, 0.8)' },
+                        },
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Base Styles */
+        html {
+            scroll-behavior: smooth;
+        }
+        
+        body {
+            background: #0a0a0f;
+            color: #e2e8f0;
+        }
+
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 6px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #0f172a;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: linear-gradient(180deg, #f59e0b, #ea580c);
+            border-radius: 3px;
+        }
+
+        /* Glassmorphism */
+        .glass {
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+        }
+        
+        .glass-strong {
+            background: rgba(15, 23, 42, 0.85);
+            backdrop-filter: blur(20px);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+        }
+
+        /* Gradient Text */
+        .text-gradient-gold {
+            background: linear-gradient(135deg, #fbbf24 0%, #f59e0b 50%, #ea580c 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .text-gradient-blue {
+            background: linear-gradient(135deg, #60a5fa 0%, #3b82f6 50%, #1d4ed8 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        /* Aurora Background */
+        .aurora {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            overflow: hidden;
+        }
+        
+        .aurora::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: 
+                radial-gradient(ellipse at 20% 20%, rgba(245, 158, 11, 0.15) 0%, transparent 50%),
+                radial-gradient(ellipse at 80% 80%, rgba(59, 130, 246, 0.15) 0%, transparent 50%),
+                radial-gradient(ellipse at 50% 50%, rgba(20, 184, 166, 0.1) 0%, transparent 50%);
+            animation: auroraMove 20s ease-in-out infinite;
+        }
+
+        @keyframes auroraMove {
+            0%, 100% { transform: translate(0, 0) rotate(0deg); }
+            33% { transform: translate(30px, -30px) rotate(5deg); }
+            66% { transform: translate(-20px, 20px) rotate(-5deg); }
+        }
+
+        /* Card Styles */
+        .card-luxury {
+            background: linear-gradient(145deg, rgba(255,255,255,0.05) 0%, rgba(255,255,255,0.02) 100%);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        
+        .card-luxury:hover {
+            transform: translateY(-10px) scale(1.02);
+            border-color: rgba(245, 158, 11, 0.3);
+            box-shadow: 0 25px 50px -12px rgba(245, 158, 11, 0.15);
+        }
+
+        /* Button Styles */
+        .btn-gold {
+            background: linear-gradient(135deg, #fbbf24 0%, #f59e0b 50%, #ea580c 100%);
+            position: relative;
+            overflow: hidden;
+            transition: all 0.3s ease;
+        }
+        
+        .btn-gold::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.3), transparent);
+            transition: left 0.5s;
+        }
+        
+        .btn-gold:hover::before {
+            left: 100%;
+        }
+        
+        .btn-gold:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 20px 40px rgba(245, 158, 11, 0.3);
+        }
+
+        .btn-outline-gold {
+            border: 2px solid rgba(245, 158, 11, 0.5);
+            color: #fbbf24;
+            transition: all 0.3s ease;
+        }
+        
+        .btn-outline-gold:hover {
+            background: rgba(245, 158, 11, 0.1);
+            border-color: #fbbf24;
+            box-shadow: 0 0 30px rgba(245, 158, 11, 0.2);
+        }
+
+        /* Reveal Animation */
+        .reveal {
+            opacity: 0;
+            transform: translateY(60px);
+            transition: all 1s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Image Hover */
+        .img-reveal {
+            overflow: hidden;
+        }
+        
+        .img-reveal img {
+            transition: transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        
+        .img-reveal:hover img {
+            transform: scale(1.1);
+        }
+
+        /* Floating Elements */
+        .float-element {
+            animation: float 6s ease-in-out infinite;
+        }
+
+        /* Grid Pattern */
+        .grid-pattern {
+            background-image: 
+                linear-gradient(rgba(255,255,255,0.03) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(255,255,255,0.03) 1px, transparent 1px);
+            background-size: 60px 60px;
+        }
+
+        /* Neon Glow */
+        .neon-glow {
+            box-shadow: 0 0 20px rgba(245, 158, 11, 0.3), 0 0 40px rgba(245, 158, 11, 0.1);
+        }
+
+        /* Tag Style */
+        .tag-popular {
+            background: linear-gradient(135deg, #f43f5e, #e11d48);
+        }
+        
+        .tag-premium {
+            background: linear-gradient(135deg, #8b5cf6, #7c3aed);
+        }
+        
+        .tag-new {
+            background: linear-gradient(135deg, #14b8a6, #0d9488);
+        }
+
+        /* Number Counter */
+        .counter-box {
+            background: linear-gradient(145deg, rgba(255,255,255,0.05), rgba(255,255,255,0.02));
+            border: 1px solid rgba(255,255,255,0.08);
+        }
+    </style>
+</head>
+<body class="font-sans antialiased overflow-x-hidden">
+
+    <!-- Navigation -->
+    <nav id="navbar" class="fixed w-full z-50 transition-all duration-500 py-5 bg-transparent">
+        <div class="container mx-auto px-6 flex justify-between items-center">
+            <a href="#" class="flex items-center gap-3 group">
+                <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-brand-gold to-brand-rose flex items-center justify-center shadow-lg group-hover:scale-110 transition duration-300">
+                    <i class="fa-solid fa-compass text-white text-xl"></i>
+                </div>
+                <div class="flex flex-col">
+                    <span class="font-display text-2xl font-bold text-white tracking-tight">MARAKY</span>
+                    <span class="text-xs text-brand-gold font-semibold tracking-[0.3em] uppercase">Tour & Travel</span>
+                </div>
+            </a>
+            
+            <!-- Desktop Menu -->
+            <div class="hidden lg:flex items-center gap-10 font-medium text-sm">
+                <a href="#home" class="text-white/70 hover:text-brand-gold transition">Home</a>
+                <a href="#about" class="text-white/70 hover:text-brand-gold transition">About</a>
+                <a href="#services" class="text-white/70 hover:text-brand-gold transition">Services</a>
+                <a href="#packages" class="text-white/70 hover:text-brand-gold transition">Packages</a>
+                <a href="#gallery" class="text-white/70 hover:text-brand-gold transition">Gallery</a>
+                <a href="#contact" class="px-7 py-3 btn-gold text-white font-bold rounded-full shadow-lg">
+                    Book Now
+                </a>
+            </div>
+
+            <!-- Mobile Menu Button -->
+            <button id="mobile-btn" class="lg:hidden w-12 h-12 glass rounded-xl flex items-center justify-center text-white text-xl">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden lg:hidden absolute top-full left-0 w-full glass-strong py-6">
+            <div class="container mx-auto px-6 flex flex-col gap-4">
+                <a href="#home" class="py-3 text-white/80 hover:text-brand-gold transition">Home</a>
+                <a href="#about" class="py-3 text-white/80 hover:text-brand-gold transition">About</a>
+                <a href="#services" class="py-3 text-white/80 hover:text-brand-gold transition">Services</a>
+                <a href="#packages" class="py-3 text-white/80 hover:text-brand-gold transition">Packages</a>
+                <a href="#gallery" class="py-3 text-white/80 hover:text-brand-gold transition">Gallery</a>
+                <a href="#contact" class="py-4 btn-gold text-white text-center font-bold rounded-xl mt-2">Book Now</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="relative min-h-screen flex items-center justify-center overflow-hidden">
+        <!-- Aurora Background -->
+        <div class="aurora"></div>
+        
+        <!-- Grid Pattern -->
+        <div class="absolute inset-0 grid-pattern opacity-50"></div>
+
+        <!-- Floating Elements -->
+        <div class="absolute top-20 left-10 w-20 h-20 glass rounded-full float-element opacity-30"></div>
+        <div class="absolute bottom-32 right-20 w-32 h-32 glass rounded-2xl float-element opacity-20" style="animation-delay: 2s;"></div>
+        <div class="absolute top-1/3 right-10 w-16 h-16 glass rounded-lg float-element opacity-25" style="animation-delay: 4s;"></div>
+
+        <!-- Content -->
+        <div class="container mx-auto px-6 relative z-10 pt-24">
+            <div class="max-w-4xl">
+                <div class="inline-flex items-center gap-3 px-5 py-2 mb-8 glass rounded-full text-brand-gold text-sm font-semibold animate-fade-up border border-brand-gold/20">
+                    <i class="fa-solid fa-crown"></i>
+                    <span>Premium Travel Agency • 5.0 Rating (42 Reviews)</span>
+                </div>
+                
+                <h1 class="font-display text-5xl md:text-7xl lg:text-8xl font-bold text-white mb-6 leading-[1.1] animate-fade-up" style="animation-delay: 0.1s;">
+                    Explore Beautiful <br>
+                    <span class="text-gradient-gold">Destinations</span> With Us
+                </h1>
+                
+                <p class="text-lg md:text-xl text-white/60 mb-10 max-w-2xl leading-relaxed animate-fade-up" style="animation-delay: 0.2s;">
+                    Professional travel services and unforgettable tour experiences from Cirebon. Your journey to extraordinary destinations begins here.
+                </p>
+                
+                <div class="flex flex-col sm:flex-row gap-4 animate-fade-up" style="animation-delay: 0.3s;">
+                    <a href="https://wa.me/6281904710075?text=Halo%20Maraky%20Tour%20%26%20Travel,%20saya%20ingin%20booking%20paket%20wisata." 
+                       target="_blank" 
+                       class="btn-gold px-8 py-4 text-white font-bold rounded-full flex items-center justify-center gap-3 text-lg">
+                        <i class="fa-brands fa-whatsapp text-xl"></i>
+                        Book via WhatsApp
+                    </a>
+                    <a href="#packages" class="btn-outline-gold px-8 py-4 font-bold rounded-full flex items-center justify-center gap-3 text-lg">
+                        <i class="fa-solid fa-map"></i>
+                        Explore Packages
+                    </a>
+                </div>
+            </div>
+
+            <!-- Hero Stats -->
+            <div class="mt-16 grid grid-cols-2 md:grid-cols-4 gap-4 max-w-3xl animate-fade-up" style="animation-delay: 0.4s;">
+                <div class="counter-box rounded-2xl p-5 text-center">
+                    <div class="text-3xl font-bold text-gradient-gold mb-1">5.0</div>
+                    <div class="text-white/50 text-sm">Rating</div>
+                </div>
+                <div class="counter-box rounded-2xl p-5 text-center">
+                    <div class="text-3xl font-bold text-brand-teal mb-1">42+</div>
+                    <div class="text-white/50 text-sm">Reviews</div>
+                </div>
+                <div class="counter-box rounded-2xl p-5 text-center">
+                    <div class="text-3xl font-bold text-brand-purple mb-1">15+</div>
+                    <div class="text-white/50 text-sm">Destinations</div>
+                </div>
+                <div class="counter-box rounded-2xl p-5 text-center">
+                    <div class="text-3xl font-bold text-brand-rose mb-1">08-22</div>
+                    <div class="text-white/50 text-sm">Open Hours</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Scroll Indicator -->
+        <div class="absolute bottom-8 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 text-white/30">
+            <span class="text-xs tracking-widest uppercase">Scroll</span>
+            <div class="w-6 h-10 border-2 border-white/30 rounded-full flex justify-center pt-2">
+                <div class="w-1.5 h-3 bg-brand-gold rounded-full animate-bounce"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-24 relative">
+        <div class="absolute inset-0 bg-gradient-to-b from-transparent via-brand-navy/50 to-transparent"></div>
+        
+        <div class="container mx-auto px-6 relative z-10">
+            <div class="flex flex-col lg:flex-row items-center gap-16">
+                <div class="lg:w-1/2 reveal">
+                    <div class="relative">
+                        <!-- Main Image -->
+                        <div class="relative rounded-3xl overflow-hidden">
+                            <div class="absolute inset-0 bg-gradient-to-t from-brand-dark via-transparent to-transparent z-10"></div>
+                            <img src="assets/armada.jpg" 
+                                 alt="Beautiful Destination" 
+                                 class="w-full h-[600px] object-cover">
+                        </div>
+                        
+                        <!-- Floating Card -->
+                        <div class="absolute -bottom-6 -right-6 glass rounded-2xl p-6 neon-glow z-20 max-w-xs">
+                            <div class="flex items-center gap-4 mb-3">
+                                <div class="w-12 h-12 rounded-full bg-gradient-to-br from-brand-gold to-brand-rose flex items-center justify-center">
+                                    <i class="fa-solid fa-award text-white text-xl"></i>
+                                </div>
+                                <div>
+                                    <div class="text-2xl font-bold text-white">5.0</div>
+                                    <div class="text-white/50 text-sm">Excellence</div>
+                                </div>
+                            </div>
+                            <div class="flex gap-1 text-brand-gold">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                        </div>
+
+                        <!-- Decorative Frame -->
+                        <div class="absolute -top-4 -left-4 w-24 h-24 border-l-2 border-t-2 border-brand-gold/30 rounded-tl-3xl"></div>
+                        <div class="absolute -bottom-4 -right-4 w-32 h-32 border-r-2 border-b-2 border-brand-gold/30 rounded-br-3xl"></div>
+                    </div>
+                </div>
+
+                <div class="lg:w-1/2 reveal">
+                    <div class="inline-flex items-center gap-2 px-4 py-2 glass rounded-full text-brand-gold text-sm font-semibold mb-6 border border-brand-gold/20">
+                        <span class="w-2 h-2 bg-brand-gold rounded-full animate-pulse"></span>
+                        About Maraky
+                    </div>
+                    
+                    <h2 class="font-display text-4xl md:text-6xl font-bold text-white mb-6 leading-tight">
+                        Your Gateway to <br>
+                        <span class="text-gradient-blue">Extraordinary</span> Journeys
+                    </h2>
+                    
+                    <p class="text-white/60 text-lg mb-8 leading-relaxed">
+                        Maraky Tour & Travel Cirebon adalah biro perjalanan wisata yang menyediakan berbagai layanan perjalanan seperti paket wisata domestik, city tour, dan layanan transportasi wisata dengan pelayanan profesional dan pengalaman terbaik bagi pelanggan.
+                    </p>
+
+                    <div class="grid grid-cols-2 gap-4 mb-8">
+                        <div class="glass rounded-xl p-5 text-center group hover:border-brand-gold/30 transition border border-transparent">
+                            <div class="w-14 h-14 mx-auto mb-3 rounded-full bg-brand-gold/10 flex items-center justify-center text-brand-gold text-2xl group-hover:scale-110 transition">
+                                <i class="fa-solid fa-shield-halved"></i>
+                            </div>
+                            <div class="font-semibold text-white">Terpercaya</div>
+                            <div class="text-white/40 text-sm">Trusted Agency</div>
+                        </div>
+                        <div class="glass rounded-xl p-5 text-center group hover:border-brand-gold/30 transition border border-transparent">
+                            <div class="w-14 h-14 mx-auto mb-3 rounded-full bg-brand-teal/10 flex items-center justify-center text-brand-teal text-2xl group-hover:scale-110 transition">
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                            <div class="font-semibold text-white">Rating Tinggi</div>
+                            <div class="text-white/40 text-sm">5.0 from 42 Reviews</div>
+                        </div>
+                        <div class="glass rounded-xl p-5 text-center group hover:border-brand-gold/30 transition border border-transparent">
+                            <div class="w-14 h-14 mx-auto mb-3 rounded-full bg-brand-purple/10 flex items-center justify-center text-brand-purple text-2xl group-hover:scale-110 transition">
+                                <i class="fa-solid fa-suitcase"></i>
+                            </div>
+                            <div class="font-semibold text-white">Paket Lengkap</div>
+                            <div class="text-white/40 text-sm">Complete Packages</div>
+                        </div>
+                        <div class="glass rounded-xl p-5 text-center group hover:border-brand-gold/30 transition border border-transparent">
+                            <div class="w-14 h-14 mx-auto mb-3 rounded-full bg-brand-rose/10 flex items-center justify-center text-brand-rose text-2xl group-hover:scale-110 transition">
+                                <i class="fa-solid fa-gem"></i>
+                            </div>
+                            <div class="font-semibold text-white">Profesional</div>
+                            <div class="text-white/40 text-sm">Premium Service</div>
+                        </div>
+                    </div>
+
+                    <a href="#packages" class="inline-flex items-center gap-3 px-8 py-4 glass rounded-full text-brand-gold font-semibold hover:bg-brand-gold/10 transition border border-brand-gold/30">
+                        Explore Our Packages <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-24 relative">
+        <div class="absolute inset-0 bg-gradient-to-b from-brand-navy/30 via-transparent to-brand-navy/30"></div>
+        
+        <div class="container mx-auto px-6 relative z-10">
+            <div class="text-center max-w-3xl mx-auto mb-16 reveal">
+                <div class="inline-flex items-center gap-2 px-4 py-2 glass rounded-full text-brand-gold text-sm font-semibold mb-6 border border-brand-gold/20">
+                    <i class="fa-solid fa-briefcase"></i>
+                    Our Services
+                </div>
+                <h2 class="font-display text-4xl md:text-6xl font-bold text-white mb-4">
+                    Premium <span class="text-gradient-gold">Travel Services</span>
+                </h2>
+                <p class="text-white/50 text-lg">Comprehensive travel solutions designed for discerning travelers seeking exceptional experiences.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Service 1 -->
+                <div class="card-luxury rounded-3xl p-8 reveal group">
+                    <div class="w-16 h-16 rounded-2xl bg-gradient-to-br from-brand-gold to-brand-rose flex items-center justify-center text-white text-3xl mb-6 group-hover:scale-110 transition duration-300 shadow-lg shadow-brand-gold/20">
+                        <i class="fa-solid fa-earth-asia"></i>
+                    </div>
+                    <h3 class="font-display text-xl font-bold text-white mb-3">Paket Wisata Domestik</h3>
+                    <p class="text-white/50 mb-6">Explore Indonesia's breathtaking destinations with our curated domestic tour packages.</p>
+                    <a href="https://wa.me/6281904710075?text=Halo,%20saya%20ingin%20paket%20wisata%20domestik." target="_blank" class="inline-flex items-center gap-2 text-brand-gold font-semibold hover:gap-4 transition">
+                        Learn More <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="card-luxury rounded-3xl p-8 reveal group" style="transition-delay: 100ms;">
+                    <div class="w-16 h-16 rounded-2xl bg-gradient-to-br from-brand-teal to-brand-blue flex items-center justify-center text-white text-3xl mb-6 group-hover:scale-110 transition duration-300 shadow-lg shadow-brand-teal/20">
+                        <i class="fa-solid fa-building-columns"></i>
+                    </div>
+                    <h3 class="font-display text-xl font-bold text-white mb-3">City Tour Cirebon</h3>
+                    <p class="text-white/50 mb-6">Discover the rich culture, history, and culinary delights of Cirebon city.</p>
+                    <a href="https://wa.me/6281904710075?text=Halo,%20saya%20ingin%20city%20tour%20cirebon." target="_blank" class="inline-flex items-center gap-2 text-brand-gold font-semibold hover:gap-4 transition">
+                        Learn More <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="card-luxury rounded-3xl p-8 reveal group" style="transition-delay: 200ms;">
+                    <div class="w-16 h-16 rounded-2xl bg-gradient-to-br from-brand-purple to-brand-rose flex items-center justify-center text-white text-3xl mb-6 group-hover:scale-110 transition duration-300 shadow-lg shadow-brand-purple/20">
+                        <i class="fa-solid fa-users-gear"></i>
+                    </div>
+                    <h3 class="font-display text-xl font-bold text-white mb-3">Tour Organizer</h3>
+                    <p class="text-white/50 mb-6">Professional tour planning and management for groups, corporate events, and special occasions.</p>
+                    <a href="https://wa.me/6281904710075?text=Halo,%20saya%20ingin%20tour%20organizer." target="_blank" class="inline-flex items-center gap-2 text-brand-gold font-semibold hover:gap-4 transition">
+                        Learn More <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+
+                <!-- Service 4 -->
+                <div class="card-luxury rounded-3xl p-8 reveal group">
+                    <div class="w-16 h-16 rounded-2xl bg-gradient-to-br from-brand-rose to-orange-500 flex items-center justify-center text-white text-3xl mb-6 group-hover:scale-110 transition duration-300 shadow-lg shadow-brand-rose/20">
+                        <i class="fa-solid fa-route"></i>
+                    </div>
+                    <h3 class="font-display text-xl font-bold text-white mb-3">Travel Antar Kota</h3>
+                    <p class="text-white/50 mb-6">Reliable intercity transportation connecting Cirebon to major destinations across Java.</p>
+                    <a href="https://wa.me/6281904710075?text=Halo,%20saya%20ingin%20travel%20antar%20kota." target="_blank" class="inline-flex items-center gap-2 text-brand-gold font-semibold hover:gap-4 transition">
+                        Learn More <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+
+                <!-- Service 5 -->
+                <div class="card-luxury rounded-3xl p-8 reveal group" style="transition-delay: 100ms;">
+                    <div class="w-16 h-16 rounded-2xl bg-gradient-to-br from-brand-blue to-cyan-500 flex items-center justify-center text-white text-3xl mb-6 group-hover:scale-110 transition duration-300 shadow-lg shadow-brand-blue/20">
+                        <i class="fa-solid fa-van-shuttle"></i>
+                    </div>
+                    <h3 class="font-display text-xl font-bold text-white mb-3">Transport Wisata</h3>
+                    <p class="text-white/50 mb-6">Comfortable tourist transportation with professional drivers and well-maintained vehicles.</p>
+                    <a href="https://wa.me/6281904710075?text=Halo,%20saya%20ingin%20transport%20wisata." target="_blank" class="inline-flex items-center gap-2 text-brand-gold font-semibold hover:gap-4 transition">
+                        Learn More <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+
+                <!-- Service 6 -->
+                <div class="card-luxury rounded-3xl p-8 reveal group" style="transition-delay: 200ms;">
+                    <div class="w-16 h-16 rounded-2xl bg-gradient-to-br from-emerald-500 to-brand-teal flex items-center justify-center text-white text-3xl mb-6 group-hover:scale-110 transition duration-300 shadow-lg shadow-emerald-500/20">
+                        <i class="fa-solid fa-people-group"></i>
+                    </div>
+                    <h3 class="font-display text-xl font-bold text-white mb-3">Group Tour / Family Trip</h3>
+                    <p class="text-white/50 mb-6">Specialized packages for family gatherings, corporate outings, and group adventures.</p>
+                    <a href="https://wa.me/6281904710075?text=Halo,%20saya%20ingin%20group%20tour." target="_blank" class="inline-flex items-center gap-2 text-brand-gold font-semibold hover:gap-4 transition">
+                        Learn More <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tour Packages Section -->
+    <section id="packages" class="py-24 relative overflow-hidden">
+        <!-- Background Glow -->
+        <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[800px] bg-brand-gold/5 rounded-full blur-3xl"></div>
+        
+        <div class="container mx-auto px-6 relative z-10">
+            <div class="text-center max-w-3xl mx-auto mb-16 reveal">
+                <div class="inline-flex items-center gap-2 px-4 py-2 glass rounded-full text-brand-gold text-sm font-semibold mb-6 border border-brand-gold/20">
+                    <i class="fa-solid fa-map-location-dot"></i>
+                    Featured Packages
+                </div>
+                <h2 class="font-display text-4xl md:text-6xl font-bold text-white mb-4">
+                    Exclusive <span class="text-gradient-gold">Tour Packages</span>
+                </h2>
+                <p class="text-white/50 text-lg">Handcrafted journeys to Indonesia's most captivating destinations.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Package 1 -->
+                <div class="group relative rounded-3xl overflow-hidden reveal">
+                    <div class="absolute inset-0 bg-gradient-to-t from-brand-dark via-brand-dark/50 to-transparent z-10"></div>
+                    <img src="assets/team.jpg" 
+                         alt="Cirebon City Tour" 
+                         class="w-full h-[450px] object-cover group-hover:scale-110 transition duration-700">
+                    
+                    <div class="absolute top-4 left-4 z-20">
+                        <span class="tag-popular px-3 py-1 text-white text-xs font-bold rounded-full">Popular</span>
+                    </div>
+                    
+                    <div class="absolute bottom-0 left-0 right-0 p-6 z-20">
+                        <h3 class="font-display text-2xl font-bold text-white mb-2">Cirebon City Tour</h3>
+                        <p class="text-white/60 text-sm mb-4">Explore Keraton, Sunan Gunung Jati, and culinary delights.</p>
+                        <div class="flex items-center justify-between">
+                            <div>
+                                <span class="text-white/40 text-xs">Starting from</span>
+                                <div class="text-brand-gold font-bold text-xl">Rp 450K</div>
+                            </div>
+                            <a href="https://wa.me/6281904710075?text=Halo,%20saya%20ingin%20booking%20Cirebon%20City%20Tour." target="_blank" 
+                               class="w-12 h-12 rounded-full bg-brand-gold flex items-center justify-center text-white hover:scale-110 transition shadow-lg shadow-brand-gold/30">
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Package 2 -->
+                <div class="group relative rounded-3xl overflow-hidden reveal" style="transition-delay: 100ms;">
+                    <div class="absolute inset-0 bg-gradient-to-t from-brand-dark via-brand-dark/50 to-transparent z-10"></div>
+                    <img src="assets/montain.jpg" 
+                         alt="Kuningan Mountain" 
+                         class="w-full h-[450px] object-cover group-hover:scale-110 transition duration-700">
+                    
+                    <div class="absolute top-4 left-4 z-20">
+                        <span class="tag-new px-3 py-1 text-white text-xs font-bold rounded-full">Nature</span>
+                    </div>
+                    
+                    <div class="absolute bottom-0 left-0 right-0 p-6 z-20">
+                        <h3 class="font-display text-2xl font-bold text-white mb-2">Kuningan Mountain Trip</h3>
+                        <p class="text-white/60 text-sm mb-4">Breathtaking mountain views and refreshing highland experience.</p>
+                        <div class="flex items-center justify-between">
+                            <div>
+                                <span class="text-white/40 text-xs">Starting from</span>
+                                <div class="text-brand-gold font-bold text-xl">Rp 750K</div>
+                            </div>
+                            <a href="https://wa.me/6281904710075?text=Halo,%20saya%20ingin%20booking%20Kuningan%20Mountain%20Trip." target="_blank" 
+                               class="w-12 h-12 rounded-full bg-brand-gold flex items-center justify-center text-white hover:scale-110 transition shadow-lg shadow-brand-gold/30">
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Package 3 -->
+                <div class="group relative rounded-3xl overflow-hidden reveal" style="transition-delay: 200ms;">
+                    <div class="absolute inset-0 bg-gradient-to-t from-brand-dark via-brand-dark/50 to-transparent z-10"></div>
+                    <img src="assets/candi.jpg" 
+                         alt="Wisata Religi" 
+                         class="w-full h-[450px] object-cover group-hover:scale-110 transition duration-700">
+                    
+                    <div class="absolute top-4 left-4 z-20">
+                        <span class="tag-premium px-3 py-1 text-white text-xs font-bold rounded-full">Spiritual</span>
+                    </div>
+                    
+                    <div class="absolute bottom-0 left-0 right-0 p-6 z-20">
+                        <h3 class="font-display text-2xl font-bold text-white mb-2">Wisata Religi Candi Borobudur</h3>
+                        <p class="text-white/60 text-sm mb-4">Spiritual journey to sacred historical sites.</p>
+                        <div class="flex items-center justify-between">
+                            <div>
+                                <span class="text-white/40 text-xs">Starting from</span>
+                                <div class="text-brand-gold font-bold text-xl">Rp 400K</div>
+                            </div>
+                            <a href="https://wa.me/6281904710075?text=Halo,%20saya%20ingin%20booking%20Wisata%20Religi." target="_blank" 
+                               class="w-12 h-12 rounded-full bg-brand-gold flex items-center justify-center text-white hover:scale-110 transition shadow-lg shadow-brand-gold/30">
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Package 4 -->
+                <div class="group relative rounded-3xl overflow-hidden reveal">
+                    <div class="absolute inset-0 bg-gradient-to-t from-brand-dark via-brand-dark/50 to-transparent z-10"></div>
+                    <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" 
+                         alt="Bandung Trip" 
+                         class="w-full h-[450px] object-cover group-hover:scale-110 transition duration-700">
+                    
+                    <div class="absolute top-4 left-4 z-20">
+                        <span class="tag-popular px-3 py-1 text-white text-xs font-bold rounded-full">Trending</span>
+                    </div>
+                    
+                    <div class="absolute bottom-0 left-0 right-0 p-6 z-20">
+                        <h3 class="font-display text-2xl font-bold text-white mb-2">Bandung One Day Trip</h3>
+                        <p class="text-white/60 text-sm mb-4">Experience the Paris of Java in a day.</p>
+                        <div class="flex items-center justify-between">
+                            <div>
+                                <span class="text-white/40 text-xs">Starting from</span>
+                                <div class="text-brand-gold font-bold text-xl">Rp 650K</div>
+                            </div>
+                            <a href="https://wa.me/6281904710075?text=Halo,%20saya%20ingin%20booking%20Bandung%20One%20Day%20Trip." target="_blank" 
+                               class="w-12 h-12 rounded-full bg-brand-gold flex items-center justify-center text-white hover:scale-110 transition shadow-lg shadow-brand-gold/30">
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Package 5 -->
+                <div class="group relative rounded-3xl overflow-hidden reveal" style="transition-delay: 100ms;">
+                    <div class="absolute inset-0 bg-gradient-to-t from-brand-dark via-brand-dark/50 to-transparent z-10"></div>
+                    <img src="assets/yogya.jpg" 
+                         alt="Yogyakarta" 
+                         class="w-full h-[450px] object-cover group-hover:scale-110 transition duration-700">
+                    
+                    <div class="absolute top-4 left-4 z-20">
+                        <span class="tag-premium px-3 py-1 text-white text-xs font-bold rounded-full">Premium</span>
+                    </div>
+                    
+                    <div class="absolute bottom-0 left-0 right-0 p-6 z-20">
+                        <h3 class="font-display text-2xl font-bold text-white mb-2">Yogyakarta Tour</h3>
+                        <p class="text-white/60 text-sm mb-4">Ancient temples, royal heritage, and cultural wonders.</p>
+                        <div class="flex items-center justify-between">
+                            <div>
+                                <span class="text-white/40 text-xs">Starting from</span>
+                                <div class="text-brand-gold font-bold text-xl">Rp 1.2M</div>
+                            </div>
+                            <a href="https://wa.me/6281904710075?text=Halo,%20saya%20ingin%20booking%20Yogyakarta%20Tour." target="_blank" 
+                               class="w-12 h-12 rounded-full bg-brand-gold flex items-center justify-center text-white hover:scale-110 transition shadow-lg shadow-brand-gold/30">
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Package 6 - Custom -->
+                <div class="card-luxury rounded-3xl p-8 flex flex-col justify-center items-center text-center reveal" style="transition-delay: 200ms;">
+                    <div class="w-20 h-20 rounded-full bg-gradient-to-br from-brand-gold to-brand-rose flex items-center justify-center text-white text-3xl mb-6 animate-pulse-glow">
+                        <i class="fa-solid fa-wand-magic-sparkles"></i>
+                    </div>
+                    <h3 class="font-display text-2xl font-bold text-white mb-3">Custom Package</h3>
+                    <p class="text-white/50 mb-6">Create your dream journey. We design personalized tours tailored to your preferences.</p>
+                    <a href="https://wa.me/6281904710075?text=Halo,%20saya%20ingin%20custom%20package." target="_blank" 
+                       class="btn-gold px-8 py-3 text-white font-bold rounded-full">
+                        Design Your Trip
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="py-24 relative">
+        <div class="container mx-auto px-6">
+            <div class="text-center max-w-3xl mx-auto mb-16 reveal">
+                <div class="inline-flex items-center gap-2 px-4 py-2 glass rounded-full text-brand-gold text-sm font-semibold mb-6 border border-brand-gold/20">
+                    <i class="fa-solid fa-images"></i>
+                    Gallery
+                </div>
+                <h2 class="font-display text-4xl md:text-6xl font-bold text-white mb-4">
+                    Journey <span class="text-gradient-gold">Memories</span>
+                </h2>
+                <p class="text-white/50 text-lg">Capturing moments from our extraordinary adventures.</p>
+            </div>
+
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                <div class="img-reveal rounded-2xl overflow-hidden h-48 reveal">
+                    <img src="https://images.unsplash.com/photo-1506929562872-bb421503ef21?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Beach" class="w-full h-full object-cover">
+                </div>
+                <div class="img-reveal rounded-2xl overflow-hidden h-48 md:col-span-2 md:h-48 reveal" style="transition-delay: 50ms;">
+                    <img src="https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Travel" class="w-full h-full object-cover">
+                </div>
+                <div class="img-reveal rounded-2xl overflow-hidden h-48 reveal" style="transition-delay: 100ms;">
+                    <img src="https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Mountain" class="w-full h-full object-cover">
+                </div>
+                <div class="img-reveal rounded-2xl overflow-hidden h-48 md:col-span-2 md:h-48 reveal">
+                    <img src="https://images.unsplash.com/photo-1530789253388-582c481c54b0?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Istanbul" class="w-full h-full object-cover">
+                </div>
+                <div class="img-reveal rounded-2xl overflow-hidden h-48 reveal" style="transition-delay: 50ms;">
+                    <img src="https://images.unsplash.com/photo-1523906834658-6e24ef2386f9?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Venice" class="w-full h-full object-cover">
+                </div>
+                <div class="img-reveal rounded-2xl overflow-hidden h-48 reveal" style="transition-delay: 100ms;">
+                    <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Beach" class="w-full h-full object-cover">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section class="py-24 relative overflow-hidden">
+        <div class="absolute inset-0 bg-gradient-to-b from-brand-navy/50 to-transparent"></div>
+        
+        <div class="container mx-auto px-6 relative z-10">
+            <div class="flex flex-col lg:flex-row items-center gap-16">
+                <div class="lg:w-1/2 reveal">
+                    <div class="inline-flex items-center gap-2 px-4 py-2 glass rounded-full text-brand-gold text-sm font-semibold mb-6 border border-brand-gold/20">
+                        <i class="fa-solid fa-heart"></i>
+                        Testimonials
+                    </div>
+                    <h2 class="font-display text-4xl md:text-5xl font-bold text-white mb-8">
+                        What Travelers <br>
+                        <span class="text-gradient-gold">Say About Us</span>
+                    </h2>
+
+                    <div class="space-y-6">
+                        <div class="glass rounded-2xl p-6 border border-white/10">
+                            <div class="flex items-center gap-1 text-brand-gold mb-3">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                            <p class="text-white/70 mb-4">"Pelayanan sangat profesional dan trip sangat menyenangkan. Tour guide sangat berpengetahuan dan perhatian."</p>
+                            <div class="flex items-center gap-3">
+                                <div class="w-12 h-12 rounded-full bg-gradient-to-br from-brand-gold to-brand-rose flex items-center justify-center text-white font-bold">D</div>
+                                <div>
+                                    <div class="font-semibold text-white">Dewi Kusuma</div>
+                                    <div class="text-white/40 text-sm">Jakarta</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="glass rounded-2xl p-6 border border-white/10">
+                            <div class="flex items-center gap-1 text-brand-gold mb-3">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                            <p class="text-white/70 mb-4">"Tour guide ramah dan perjalanan sangat terorganisir. Harga worth it dengan pengalaman yang diberikan."</p>
+                            <div class="flex items-center gap-3">
+                                <div class="w-12 h-12 rounded-full bg-gradient-to-br from-brand-teal to-brand-blue flex items-center justify-center text-white font-bold">R</div>
+                                <div>
+                                    <div class="font-semibold text-white">Rudi Hartono</div>
+                                    <div class="text-white/40 text-sm">Bandung</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="lg:w-1/2 reveal">
+                    <div class="glass rounded-3xl p-10 neon-glow relative overflow-hidden">
+                        <div class="absolute top-0 right-0 w-64 h-64 bg-brand-gold/10 rounded-full blur-3xl"></div>
+                        
+                        <div class="relative z-10 text-center">
+                            <div class="text-8xl font-bold text-gradient-gold mb-4">5.0</div>
+                            <div class="flex justify-center gap-2 text-brand-gold text-3xl mb-6">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                            <div class="text-2xl font-semibold text-white mb-2">Exceptional Rating</div>
+                            <div class="text-white/50 mb-8">Based on 42 verified customer reviews</div>
+                            
+                            <div class="grid grid-cols-3 gap-4">
+                                <div class="glass rounded-xl p-4">
+                                    <div class="text-3xl font-bold text-brand-gold">42+</div>
+                                    <div class="text-xs text-white/50">Reviews</div>
+                                </div>
+                                <div class="glass rounded-xl p-4">
+                                    <div class="text-3xl font-bold text-brand-teal">100%</div>
+                                    <div class="text-xs text-white/50">Satisfied</div>
+                                </div>
+                                <div class="glass rounded-xl p-4">
+                                    <div class="text-3xl font-bold text-brand-purple">5+</div>
+                                    <div class="text-xs text-white/50">Years</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="py-24 relative">
+        <div class="container mx-auto px-6 max-w-4xl">
+            <div class="text-center mb-16 reveal">
+                <div class="inline-flex items-center gap-2 px-4 py-2 glass rounded-full text-brand-gold text-sm font-semibold mb-6 border border-brand-gold/20">
+                    <i class="fa-solid fa-circle-question"></i>
+                    FAQ
+                </div>
+                <h2 class="font-display text-4xl md:text-5xl font-bold text-white mb-4">
+                    Common <span class="text-gradient-gold">Questions</span>
+                </h2>
+            </div>
+
+            <div class="space-y-4 reveal">
+                <div class="glass rounded-2xl overflow-hidden border border-white/10">
+                    <button class="w-full px-6 py-5 text-left flex justify-between items-center hover:bg-white/5 transition" onclick="toggleFaq(this)">
+                        <span class="font-semibold text-white">Bagaimana cara booking paket wisata?</span>
+                        <i class="fa-solid fa-chevron-down text-brand-gold transition-transform duration-300"></i>
+                    </button>
+                    <div class="hidden px-6 py-4 text-white/60 bg-white/5 border-t border-white/10">
+                        Anda dapat menghubungi kami via WhatsApp di 0819-0471-0075 atau menekan tombol "Book Now" di website. Tim kami akan membalas secepatnya untuk konfirmasi dan detail pembayaran.
+                    </div>
+                </div>
+
+                <div class="glass rounded-2xl overflow-hidden border border-white/10">
+                    <button class="w-full px-6 py-5 text-left flex justify-between items-center hover:bg-white/5 transition" onclick="toggleFaq(this)">
+                        <span class="font-semibold text-white">Apakah harga sudah termasuk tiket masuk wisata?</span>
+                        <i class="fa-solid fa-chevron-down text-brand-gold transition-transform duration-300"></i>
+                    </button>
+                    <div class="hidden px-6 py-4 text-white/60 bg-white/5 border-t border-white/10">
+                        Tergantung paket yang dipilih. Paket reguler umumnya include transportasi dan guide saja. Paket all-in sudah termasuk tiket masuk, makan, dan akomodasi. Detail akan dijelaskan saat inquiry.
+                    </div>
+                </div>
+
+                <div class="glass rounded-2xl overflow-hidden border border-white/10">
+                    <button class="w-full px-6 py-5 text-left flex justify-between items-center hover:bg-white/5 transition" onclick="toggleFaq(this)">
+                        <span class="font-semibold text-white">Bisa request destinasi khusus?</span>
+                        <i class="fa-solid fa-chevron-down text-brand-gold transition-transform duration-300"></i>
+                    </button>
+                    <div class="hidden px-6 py-4 text-white/60 bg-white/5 border-t border-white/10">
+                        Tentu! Kami menyediakan custom package. Silakan informasikan destinasi impian Anda, jumlah peserta, dan budget, tim kami akan merancang itinerary terbaik untuk Anda.
+                    </div>
+                </div>
+
+                <div class="glass rounded-2xl overflow-hidden border border-white/10">
+                    <button class="w-full px-6 py-5 text-left flex justify-between items-center hover:bg-white/5 transition" onclick="toggleFaq(this)">
+                        <span class="font-semibold text-white">Apakah ada minimal peserta untuk group tour?</span>
+                        <i class="fa-solid fa-chevron-down text-brand-gold transition-transform duration-300"></i>
+                    </button>
+                    <div class="hidden px-6 py-4 text-white/60 bg-white/5 border-t border-white/10">
+                        Untuk group tour, minimal 10 orang. Namun kami juga menyediakan private tour untuk 2-5 orang dengan harga yang disesuaikan. Silakan konsultasikan kebutuhan Anda.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-24 relative overflow-hidden">
+        <div class="absolute inset-0 bg-gradient-to-r from-brand-navy via-brand-blue/20 to-brand-navy"></div>
+        <div class="absolute inset-0 grid-pattern opacity-30"></div>
+        
+        <!-- Animated Orbs -->
+        <div class="absolute top-1/4 left-1/4 w-64 h-64 bg-brand-gold/20 rounded-full blur-3xl animate-pulse"></div>
+        <div class="absolute bottom-1/4 right-1/4 w-96 h-96 bg-brand-teal/10 rounded-full blur-3xl animate-pulse" style="animation-delay: 1s;"></div>
+        
+        <div class="container mx-auto px-6 text-center relative z-10 reveal">
+            <h2 class="font-display text-4xl md:text-6xl font-bold text-white mb-6">
+                Start Your Journey <br>
+                <span class="text-gradient-gold">With Us</span>
+            </h2>
+            <p class="text-white/60 text-lg mb-10 max-w-2xl mx-auto">
+                Jadikan perjalanan Anda tak terlupakan dengan layanan profesional dari Maraky Tour & Travel. Hubungi kami sekarang!
+            </p>
+            <a href="https://wa.me/6281904710075?text=Halo%20Maraky%20Tour%20%26%20Travel,%20saya%20ingin%20booking%20paket%20wisata." target="_blank" 
+               class="btn-gold px-10 py-5 text-white font-bold rounded-full text-lg inline-flex items-center gap-3">
+                <i class="fa-brands fa-whatsapp text-2xl"></i>
+                Contact via WhatsApp
+            </a>
+        </div>
+    </section>
+
+    <!-- Contact & Map Section -->
+    <section id="contact" class="py-24 relative">
+        <div class="container mx-auto px-6">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-0 rounded-3xl overflow-hidden reveal glass border border-white/10">
+                
+                <!-- Contact Info -->
+                <div class="p-10 lg:p-14 relative overflow-hidden">
+                    <div class="absolute top-0 right-0 w-64 h-64 bg-brand-gold/10 rounded-full blur-3xl"></div>
+                    <div class="absolute bottom-0 left-0 w-48 h-48 bg-brand-teal/10 rounded-full blur-3xl"></div>
+                    
+                    <div class="relative z-10">
+                        <div class="inline-flex items-center gap-2 px-4 py-2 glass rounded-full text-brand-gold text-sm font-semibold mb-6 border border-brand-gold/20">
+                            <i class="fa-solid fa-address-card"></i>
+                            Contact Us
+                        </div>
+                        <h2 class="font-display text-3xl font-bold text-white mb-6">Get In Touch</h2>
+                        <p class="text-white/50 mb-10">Ready to serve you from 08:00 - 22:00 WIB</p>
+                        
+                        <div class="space-y-6">
+                            <div class="flex items-start gap-4">
+                                <div class="w-14 h-14 rounded-2xl glass flex items-center justify-center flex-shrink-0 text-brand-gold">
+                                    <i class="fa-solid fa-location-dot text-xl"></i>
+                                </div>
+                                <div>
+                                    <h5 class="font-bold text-white mb-1">Address</h5>
+                                    <p class="text-white/50 text-sm leading-relaxed">Sentani Regency F6<br>Tukmudal, Kec. Sumber<br>Kabupaten Cirebon<br>Jawa Barat 45611</p>
+                                </div>
+                            </div>
+
+                            <div class="flex items-start gap-4">
+                                <div class="w-14 h-14 rounded-2xl glass flex items-center justify-center flex-shrink-0 text-brand-gold">
+                                    <i class="fa-brands fa-whatsapp text-xl"></i>
+                                </div>
+                                <div>
+                                    <h5 class="font-bold text-white mb-1">WhatsApp</h5>
+                                    <p class="text-white text-xl font-semibold">0819-0471-0075</p>
+                                    <a href="https://wa.me/6281904710075" target="_blank" class="text-brand-gold text-sm hover:underline">Chat Now →</a>
+                                </div>
+                            </div>
+
+                            <div class="flex items-start gap-4">
+                                <div class="w-14 h-14 rounded-2xl glass flex items-center justify-center flex-shrink-0 text-brand-gold">
+                                    <i class="fa-brands fa-instagram text-xl"></i>
+                                </div>
+                                <div>
+                                    <h5 class="font-bold text-white mb-1">Instagram</h5>
+                                    <p class="text-white/50">@marakytravel</p>
+                                </div>
+                            </div>
+
+                            <div class="flex items-start gap-4">
+                                <div class="w-14 h-14 rounded-2xl glass flex items-center justify-center flex-shrink-0 text-brand-gold">
+                                    <i class="fa-solid fa-clock text-xl"></i>
+                                </div>
+                                <div>
+                                    <h5 class="font-bold text-white mb-1">Operational Hours</h5>
+                                    <p class="text-white/50">08:00 – 22:00 WIB</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Map -->
+                <div class="h-full min-h-[400px] relative bg-slate-800">
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3962.035042145421!2d108.5572383142666!3d-6.715682995135938!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e6ee26b6fffffff%3A0x5e5e5e5e5e5e5e5e!2sTukmudal%2C%20Sumber%2C%20Cirebon%2C%20West%20Java!5e0!3m2!1sen!2sid!4v1620000000000!5m2!1sen!2sid" 
+                        width="100%" 
+                        height="100%" 
+                        style="border:0; filter: grayscale(100%) invert(92%) contrast(83%);" 
+                        allowfullscreen="" 
+                        loading="lazy"
+                        class="absolute inset-0"
+                    ></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="relative pt-20 pb-8 border-t border-white/10">
+        <div class="absolute inset-0 bg-gradient-to-t from-brand-navy to-transparent"></div>
+        
+        <div class="container mx-auto px-6 relative z-10">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
+                <div class="col-span-1 md:col-span-1">
+                    <a href="#" class="flex items-center gap-3 mb-4">
+                        <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-brand-gold to-brand-rose flex items-center justify-center">
+                            <i class="fa-solid fa-compass text-white text-xl"></i>
+                        </div>
+                        <div class="flex flex-col">
+                            <span class="font-display text-xl font-bold text-white">MARAKY</span>
+                            <span class="text-xs text-brand-gold tracking-widest">TOUR & TRAVEL</span>
+                        </div>
+                    </a>
+                    <p class="text-white/40 text-sm leading-relaxed">
+                        Premium travel experiences from Cirebon. Your journey to extraordinary destinations begins here.
+                    </p>
+                </div>
+                
+                <div>
+                    <h4 class="font-bold text-lg mb-4 text-brand-gold">Quick Links</h4>
+                    <ul class="space-y-2 text-white/40">
+                        <li><a href="#home" class="hover:text-brand-gold transition">Home</a></li>
+                        <li><a href="#about" class="hover:text-brand-gold transition">About Us</a></li>
+                        <li><a href="#services" class="hover:text-brand-gold transition">Services</a></li>
+                        <li><a href="#packages" class="hover:text-brand-gold transition">Packages</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="font-bold text-lg mb-4 text-brand-gold">Services</h4>
+                    <ul class="space-y-2 text-white/40">
+                        <li><a href="#" class="hover:text-brand-gold transition">Paket Wisata</a></li>
+                        <li><a href="#" class="hover:text-brand-gold transition">City Tour</a></li>
+                        <li><a href="#" class="hover:text-brand-gold transition">Tour Organizer</a></li>
+                        <li><a href="#" class="hover:text-brand-gold transition">Group Tour</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="font-bold text-lg mb-4 text-brand-gold">Contact</h4>
+                    <ul class="space-y-3 text-white/40">
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-phone text-brand-gold"></i> 0819-0471-0075</li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-envelope text-brand-gold"></i> info@marakytravel.com</li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-clock text-brand-gold"></i> 08:00 - 22:00</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-white/10 pt-8 flex flex-col md:flex-row justify-between items-center">
+                <p class="text-white/30 text-sm">&copy; 2024 Maraky Tour & Travel. All rights reserved.</p>
+                <div class="flex space-x-4 mt-4 md:mt-0">
+                    <a href="#" class="w-10 h-10 rounded-full glass flex items-center justify-center hover:bg-brand-gold hover:text-white transition text-white/60">
+                        <i class="fa-brands fa-facebook-f"></i>
+                    </a>
+                    <a href="#" class="w-10 h-10 rounded-full glass flex items-center justify-center hover:bg-brand-gold hover:text-white transition text-white/60">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+                    <a href="#" class="w-10 h-10 rounded-full glass flex items-center justify-center hover:bg-green-500 hover:text-white transition text-white/60">
+                        <i class="fa-brands fa-whatsapp"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp -->
+    <a href="https://wa.me/6281904710075?text=Halo%20Maraky%20Tour%20%26%20Travel,%20saya%20ingin%20booking." target="_blank" 
+       class="fixed bottom-6 right-6 z-50 w-16 h-16 rounded-full bg-gradient-to-r from-green-500 to-emerald-600 flex items-center justify-center text-white shadow-2xl hover:scale-110 transition duration-300 animate-float group">
+        <i class="fa-brands fa-whatsapp text-3xl"></i>
+        <div class="absolute right-20 bg-white text-slate-900 px-4 py-2 rounded-xl text-sm font-bold shadow-xl opacity-0 group-hover:opacity-100 transition whitespace-nowrap">
+            Chat with us
+        </div>
+    </a>
+
+    <!-- JavaScript -->
+    <script>
+        // Navbar Effect
+        const navbar = document.getElementById('navbar');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) {
+                navbar.classList.add('glass-strong', 'py-3');
+                navbar.classList.remove('bg-transparent', 'py-5');
+            } else {
+                navbar.classList.remove('glass-strong', 'py-3');
+                navbar.classList.add('bg-transparent', 'py-5');
+            }
+        });
+
+        // Mobile Menu
+        const mobileBtn = document.getElementById('mobile-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        
+        mobileBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        mobileMenu.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+
+        // Scroll Reveal
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: "0px 0px -50px 0px"
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.reveal').forEach(el => {
+            observer.observe(el);
+        });
+
+        // FAQ Toggle
+        function toggleFaq(button) {
+            const content = button.nextElementSibling;
+            const icon = button.querySelector('i');
+            
+            if (content.classList.contains('hidden')) {
+                content.classList.remove('hidden');
+                icon.style.transform = 'rotate(180deg)';
+            } else {
+                content.classList.add('hidden');
+                icon.style.transform = 'rotate(0deg)';
+            }
+        }
+    </script>
+</body>
+</html>
